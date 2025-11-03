@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio de LALY GBINMAHITO Christian Djidjoho - Administrateur Systèmes & Réseaux" />
+  <title>LALY Christian | Admin Systèmes & Réseaux</title>
+  <style>
+    :root {
+      --bg-color: #0d1117;
+      --text-color: #e6edf3;
+      --accent-color: #58a6ff;
+      --card-bg: #161b22;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      line-height: 1.6;
+    }
+    header {
+      background-color: var(--card-bg);
+      padding: 2rem;
+      text-align: center;
+      border-bottom: 1px solid #30363d;
+    }
+    header h1 {
+      color: var(--accent-color);
+      font-size: 2rem;
+    }
+    header p { color: #8b949e; font-size: 1rem; }
+    section {
+      max-width: 900px;
+      margin: 3rem auto;
+      padding: 0 1.5rem;
+    }
+    h2 {
+      color: var(--accent-color);
+      border-bottom: 2px solid var(--accent-color);
+      display: inline-block;
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+    }
+    .card {
+      background-color: var(--card-bg);
+      padding: 1.5rem;
+      border-radius: 10px;
+      margin-bottom: 1.5rem;
+      transition: 0.3s;
+    }
+    .card:hover { transform: translateY(-3px); }
+    a {
+      color: var(--accent-color);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: #8b949e;
+      padding: 2rem 0;
+      border-top: 1px solid #30363d;
+      margin-top: 2rem;
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.5rem; }
+      section { margin: 2rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>LALY GBINMAHITO Christian Djidjoho</h1>
+    <p>Administrateur Systèmes & Réseaux | Passionné de Cloud & Automatisation</p>
+  </header>
+
+  <section id="about">
+    <h2>À propos</h2>
+    <div class="card">
+      <p>🎓 Master 1 en Administration Systèmes et Réseaux</p>
+      <p>📍 Étampes, France</p>
+      <p>📧 <a href="mailto:christianlaly7@gmail.com">christianlaly7@gmail.com</a></p>
+      <p>🔗 <a href="https://www.linkedin.com/in/christian-djidjoho-laly-gbinmahito-6123b7200/" target="_blank">LinkedIn</a></p>
+      <p>Mon objectif : contribuer à la fiabilité, la sécurité et la performance des infrastructures IT en entreprise.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Compétences</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Systèmes :</strong> Linux (Ubuntu, Debian, CentOS), Windows Server</li>
+        <li><strong>Réseaux :</strong> DHCP, DNS, VLAN, TCP/IP, Cisco</li>
+        <li><strong>Virtualisation :</strong> VMware, VirtualBox, Hyper-V</li>
+        <li><strong>Automatisation :</strong> Bash, PowerShell</li>
+        <li><strong>Supervision :</strong> Zabbix, Grafana</li>
+        <li><strong>Sécurité :</strong> UFW, iptables, sauvegarde Rsync</li>
+        <li><strong>Cloud :</strong> Azure, AWS</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projets Techniques</h2>
+
+    <div class="card">
+      <h3>🕸️ Serveur Web sous Linux</h3>
+      <p>Installation et configuration d’un serveur web Apache/Nginx sur Ubuntu, avec DNS local et durcissement SSH.</p>
+      <p><strong>Compétences :</strong> Linux, Apache, Sécurité, DNS</p>
+    </div>
+
+    <div class="card">
+      <h3>🧱 Active Directory + GPO</h3>
+      <p>Mise en place d’un domaine Windows Server, gestion des comptes utilisateurs et application de stratégies GPO.</p>
+      <p><strong>Compétences :</strong> Windows Server, PowerShell, GPO</p>
+    </div>
+
+    <div class="card">
+      <h3>📊 Supervision Réseau (Zabbix/Grafana)</h3>
+      <p>Déploiement d’un système de monitoring complet pour serveurs et services, avec tableaux de bord personnalisés.</p>
+      <p><strong>Compétences :</strong> Zabbix, Grafana, SNMP</p>
+    </div>
+
+    <div class="card">
+      <h3>🔐 Sécurisation Serveur</h3>
+      <p>Configuration d’un pare-feu UFW, mise en place de sauvegardes automatisées via Rsync et scripts Bash.</p>
+      <p><strong>Compétences :</strong> Sécurité, scripts Bash, Linux</p>
+    </div>
+
+    <div class="card">
+      <h3>⚙️ Automatisation (Bash / PowerShell)</h3>
+      <p>Création de scripts pour la gestion d’utilisateurs, les sauvegardes et la supervision des services.</p>
+      <p><strong>Compétences :</strong> Scripting, automatisation, PowerShell</p>
+    </div>
+
+    <div class="card">
+      <h3>☁️ Mini-Lab Cloud (Azure / AWS)</h3>
+      <p>Déploiement d’une VM Linux sur Azure et configuration d’un accès SSH sécurisé.</p>
+      <p><strong>Compétences :</strong> Cloud, Réseau, Sécurité</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Formations</h2>
+    <div class="card">
+      <p>🎓 Master 1 en Administration Systèmes et Réseaux</p>
+      <p>📘 Formations : Microsoft Learn, Linux Essentials, AWS Cloud Basics</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 - LALY GBINMAHITO Christian Djidjoho | Portfolio Systèmes & Réseaux
+  </footer>
+</body>
+</html>
